@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text to PDF</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Text to PDF</h1>
+    <div class="settings">
+      <label>Filename: <input id="filename" value="example-document"></label>
+      <label>Font:
+  <select id="font">
+    <option>Poppins</option>
+    <option>Roboto</option>
+    <option>Courier Prime</option>
+    <option>Georgia</option>
+    <option>Sans-serif</option>
+    <option>Serif</option>
+    <option>Monospace</option>
+  </select>
+</label>
+      <label>Size:
+        <select id="size">
+          <option>Small</option>
+          <option selected>Medium</option>
+          <option>Large</option>
+        </select>
+      </label>
+      <label>Page Size:
+        <select id="pageSize">
+          <option>A4</option>
+          <option>Letter</option>
+        </select>
+      </label>
+      <label>Orientation:
+        <select id="orientation">
+          <option>Portrait</option>
+          <option>Landscape</option>
+        </select>
+      </label>
+      <button id="download">Download PDF</button>
+    </div>
+
+    <textarea id="editor" placeholder="Write or drop your text here..."></textarea>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
